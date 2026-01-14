@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+
+}
+
+.beauty {
+    max-width: 1240px;
+    width: 100%;
+    height: 600px;
+    margin-top: 85px;
+    display: flex;
+}
+
+.beauty_text {
+    width: 640px;
+    height: 600px;
+    margin: 0px 135px;
+    padding: 25px 0px;
+}
+
+.beauty_h {
+    width: 480px;
+    font-weight: 500;
+    font-size: 56px;
+    line-height: 70px;
+    margin-bottom: 20px;
+    padding: 0px 15px;
+}
+
+.beauty_p {
+    width: 608px;
+    font-size: 20px;
+    line-height: 32px;
+    margin-bottom: 10px;
+    color: #555555;
+    padding: 0px 15px;
+}
+
+.beauty_scn_p {
+    width: 608px;
+    font-size: 20px;
+    line-height: 32px;
+    margin-bottom: 50px;
+    color: #555555;
+    padding: 0px 15px;
+}
+
+.beauty_btn {
+    width: 148px;
+    height: 56px;
+    margin-left: 15px;
+    background-color: #402F2C;
+    color: #fff;
+    font-style: 14px;
+    border: none;
+    border-radius: 5px;
+}

@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+
+}
+.hdr {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 40px;
+  /* color: #fff; */
+}
+
+
+.hdr-logo {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+
+.hdr-nav {
+  display: flex;
+  gap: 24px;
+}
+
+.hdr-link {
+  font-size: 14px;
+  text-decoration: none;
+  color: #000;
+  cursor: pointer;
+}
+
+
+/* .hdr-btn {
+  padding: 8px 16px;
+  border: none;
+  cursor: pointer;
+  color: #222;
+  border-radius: 5px;
+} */
+
+.hdr-icons{
+    /* color: #000; */
+    gap: 15px;
+}

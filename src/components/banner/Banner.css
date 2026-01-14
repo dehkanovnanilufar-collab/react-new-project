@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+
+}
+
+.hero {
+  max-width: 1440px;
+  width: 100%;
+  display: flex;
+  padding: 10px 35px;
+  justify-content: space-between;
+  background-color: #F9F6F5;
+  margin: 10px 35px;
+}
+
+
+.hero-title {
+  font-size: 56px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #000000;
+  padding: 30px 5px;
+font-family: "Red Hat Display", sans-serif;
+}
+
+.hero-text {
+  font-size: 24px;
+  color: #000000;
+  margin-bottom: 24px;
+  font-family: "Red Hat Display", sans-serif;
+
+}
+
+.hero-input {
+  width: 326px;
+  padding: 12px;
+  margin-bottom: 60px;
+  border: 1px solid #ccc;
+  display: flex;
+}
+
+.hero-btn {
+  padding: 16px 48px ;
+  border: none;
+  background:#402F2C;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 5px;
+}

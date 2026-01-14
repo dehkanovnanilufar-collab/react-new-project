@@ -1,0 +1,28 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+
+}
+
+.Degrees {
+    max-width: 1250px;
+    width: 100%;
+    height: 250px;
+    background-color: #FDF8F5;
+    margin-left: 140px;
+    border-radius: 5px;
+}
+
+.degrees_ps {
+    display: flex;
+    margin-top: 85px;
+    justify-content: center;
+    text-align: center;
+    gap: 300px;
+    padding: 105px 0px;
+    font-size: 32px;
+    font-weight: 500;
+}
